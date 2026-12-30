@@ -8,6 +8,8 @@ The SwiftUI renewal calendar from **OpenRenewals 2.0.1 (build 13)**, packaged wi
   <img src="Docs/dark.png" width="30%" alt="The same calendar in dark mode">
 </p>
 
+Original design by [Maksym Kunytsia](https://x.com/marten_maxxx) — [Subscription Calendar Interaction](https://x.com/marten_maxxx/status/2135395547121176906)
+
 ## Run the demo
 
 1. Open [CalendarDemo.xcodeproj](Demo/CalendarDemo.xcodeproj) in Xcode 27.2 or another compatible Xcode with Swift 6.2 or later.
